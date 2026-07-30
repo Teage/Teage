@@ -1,42 +1,4 @@
-# Hi, I'm Emmanuel P. Teage 👋
-
-I'm a Software Engineer from Liberia with a passion for building web applications, learning cloud technologies, and solving real-world problems through software.
-🔭 I'm currently building a Hospital Management System using Flask, HTML, CSS, JavaScript, and SQLite.
-
- Currently learning:
-- Flask
-- Python
-- Git & GitHub
-- SQL
-- Linux
-- DevOps
-
-- ## Technologies
-
-- Python
-- Flask
-- HTML
-- CSS
-- JavaScript
-- SQLite
-- MS SQLServer
-- Java
-- SpringBoot
-- Git
-- Hibernate
-- JSP
-- JSF
-- C-Sharp
-- Android
-
-  ## Contacts Information:
-  Email: emmanuelteage22@gmail.com
-  LinkIn: www.linkedin.com/in/emmanuel-teage
-
-  💼 I'm interested in opportunities in Software Engineering, Backend Development, Cloud Engineering, and DevOps.
-  **⚡ Fun fact**: I enjoy learning new technologies and building software that solves real-world problems.
-
-  # 💫 About Me:
+ # 💫 About Me:
 # Hi, I'm Emmanuel P. Teage 👋<br><br>I'm a Software Engineer from Liberia with a passion for building web applications, learning cloud technologies, and solving real-world problems through software.<br>🔭 I'm currently building a Hospital Management System using Flask, HTML, CSS, JavaScript, and SQLite.<br><br> Currently learning:<br>- Flask<br>- Python<br>- Git & GitHub<br>- SQL<br>- Linux<br>- DevOps<br><br>- ## Technologies<br><br>- Python<br>- Flask<br>- HTML<br>- CSS<br>- JavaScript<br>- SQLite<br>- MS SQLServer<br>- Java<br>- SpringBoot<br>- Git<br>- Hibernate<br>- JSP<br>- JSF<br>- C-Sharp<br><br>  ## Contacts Information:<br>  Email: emmanuelteage22@gmail.com<br>  LinkIn: www.linkedin.com/in/emmanuel-teage<br><br>  💼 I'm interested in opportunities in Software Engineering, Backend Development, Cloud Engineering, and DevOps.<br>  **⚡ Fun fact**: I enjoy learning new technologies and building software that solves real-world problems.<br>
 
 
